@@ -1,0 +1,7 @@
+{
+  "name": "MindfulCommute",
+  "description": "A high-end corporate carpooling app focused on sustainability, networking, and employee well-being.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
